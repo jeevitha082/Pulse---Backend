@@ -94,6 +94,13 @@ describe('Register API', () => {
 });
 
 describe('Login API', () => {
+  test('returns no user when checking a session without an auth cookie', async () => {
+    const response = await request(app).get('/api/auth/me');
+
+    expect(response.status).toBe(200);
+    expect(response.body).toBeNull();
+  });
+
   test('logs in a valid user and sets an auth cookie', async () => {
     const user = { ...admin, password: await bcrypt.hash('secure-pass-123', 4) };
     User.findOne.mockReturnValue({ select: jest.fn().mockResolvedValue(user) });

@@ -169,6 +169,8 @@ if (require.main === module) {
   start();
 }
 
+module.exports = { app, server, start };
+
 module.exports = {
   app,
   server,

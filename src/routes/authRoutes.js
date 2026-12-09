@@ -65,8 +65,14 @@ router.post('/logout', authenticate, (req, res) => {
   res.json({ message: 'Logged out' });
 });
 
-router.get('/me', authenticate, (req, res) => {
-  res.json({ id: req.user._id, name: req.user.name, email: req.user.email, role: req.user.role });
+router.get('/me', (req, res) => {
+  if (!req.cookies?.token && !req.headers.authorization) {
+    return res.json(null);
+  }
+
+  authenticate(req, res, () => {
+    res.json({ id: req.user._id, name: req.user.name, email: req.user.email, role: req.user.role });
+  });
 });
 
 module.exports = router;
