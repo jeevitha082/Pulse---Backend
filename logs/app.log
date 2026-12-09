@@ -1,0 +1,10 @@
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-06T15:11:52.666Z","user":"6b157b383904fd1f6b78d6f0"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-06T15:12:34.050Z","user":"6b157b623904fd1f6b78d6f1"}
+{"endpoint":"/api/auth/login","level":"info","message":"User logged in","timestamp":"2026-12-06T15:16:36.592Z","user":"6b157b623904fd1f6b78d6f1"}
+{"endpoint":"/api/auth/register","level":"info","message":"User registered","timestamp":"2026-12-07T03:15:16.101Z","user":"6b1624c42fda84c342262c56"}
+{"endpoint":"/api/tasks","level":"info","message":"Task created","task":"6b16251c2fda84c342262c57","timestamp":"2026-12-07T03:16:44.059Z","user":"6b1624c42fda84c342262c56"}
+{"endpoint":"/api/auth/logout","level":"info","message":"User logged out","timestamp":"2026-12-07T03:18:57.506Z","user":"6b1624c42fda84c342262c56"}
+{"endpoint":"/api/auth/login","level":"info","message":"User logged in","timestamp":"2026-12-07T03:19:28.490Z","user":"6b157b623904fd1f6b78d6f1"}
+{"endpoint":"/api/auth/login","level":"info","message":"User logged in","timestamp":"2026-12-07T03:23:33.179Z","user":"6b157b623904fd1f6b78d6f1"}
+{"endpoint":"/api/users/6b157b623904fd1f6b78d6f1","level":"info","message":"Admin updated user","target":"6b157b623904fd1f6b78d6f1","timestamp":"2026-12-08T03:42:55.895Z","user":"6b157b623904fd1f6b78d6f1"}
+{"endpoint":"/api/tasks","level":"info","message":"Task created","task":"6b177d01817d330bee8ed8f6","timestamp":"2026-12-08T03:44:01.321Z","user":"6b157b623904fd1f6b78d6f1"}
